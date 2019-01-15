@@ -1,6 +1,6 @@
 Welcome to the SCPSL_Smod_MOTD wiki!
 
-### Current List of variables for `motd_messages`
+### List of variables for `motd_messages`
 | Variable |
 |-----------------|
 | $ServerName |
@@ -8,6 +8,15 @@ Welcome to the SCPSL_Smod_MOTD wiki!
 | $curPlayerCount |
 | $roundDurSec |
 | $roundDurSec |
+#### You can also get any config value from the vanilla game or smod!  The format is `$<type>[config_name]`  See below list to see what you can replace `<type>` with.
+##### Lists and dictionaries not supported yet but may in the future!
+| Type |
+|-----------------|
+| `S`  String |
+| `I`  Integer |
+| `F`  Float (numbers with decimals) |
+| `B`  Boolean (true or false) |
+#### for example `$I[max_players]` will get the set max player count for your server!
 
 ### Config
 Config Option | Value Type | Default Value | Description
