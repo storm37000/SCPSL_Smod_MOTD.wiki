@@ -21,7 +21,7 @@ Welcome to the SCPSL_Smod_MOTD wiki!
 ### Config
 Config Option | Value Type | Default Value | Description
 -- | :--: | :--: | --
-**`motd_messages`** | Dictionary | `Welcome to $PlayerListTitle !:5` | Format is message:seconds (time to show message on screen).  See above list for variables.
+**`motd_messages`** | Dictionary | `Welcome to $PlayerListTitle !:5` | Format is message:seconds (time to show message on screen).  See above list for variables. supports the same format tags as server name.
 **`motd_printplugins`** | Boolean | true | Enable printing a list of all enabled plugins after the above message(s)
 **`motd_ignoredplugins`** | String List | empty | What plugins to hide from users. This goes by plugin attributes name.
 **`motd_printpluginsformat`** | String | `<size=25%><color='yellow'>$name</color> $version by $author - '$description'</size>` | Allows you to customize format (color,size,order,ect) of the plugin list, supports the same format tags as server name.
