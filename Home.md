@@ -7,7 +7,7 @@ Welcome to the SCPSL_Smod_MOTD wiki!
 | $PlayerListTitle |
 | $curPlayerCount |
 | $roundDurSec |
-| $roundDurSec |
+| $roundDurMin |
 #### You can also get any config value from the vanilla game or smod!  The format is `$<type>[config_name]`  See below list to see what you can replace `<type>` with.
 ##### Lists and dictionaries not supported yet but may in the future!
 | Type |
